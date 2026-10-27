@@ -15,7 +15,7 @@ For this turn, you are planning only.
 - Do not edit project files except the plan markdown file.
 - Do not run mutating terminal commands, commit, push, or perform external actions.
 - You may inspect the repo or other context with read-only commands/tools when needed.
-- Your deliverable is a markdown plan saved inside the active workspace under `plans/` (a visible, non-hidden directory; in the main workspace this is `D:\homework\plans\`).
+- Your deliverable is a markdown plan saved inside the active workspace under `plans/` (a visible, non-hidden directory; in the main workspace this is `plans\`).
 
 ## Output requirements
 Write a markdown plan that is concrete and actionable. Include file paths, commands, and verification steps.
